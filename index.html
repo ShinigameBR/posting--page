@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <header>
+      <h1>Mini Social 🚀</h1>
+      <p>Compartilhe seus pensamentos</p>
+    </header>
+
+    <form id="form-post" class="card">
+      <input 
+        type="text" 
+        id="titulo" 
+        placeholder="Título do post"
+        required
+      >
+
+      <textarea 
+        id="conteudo" 
+        placeholder="O que você está pensando?"
+        required
+      ></textarea>
+
+      <button type="submit" id="btn-postar">
+        Postar
+      </button>
+
+      <span id="status"></span>
+    </form>
+
+    <section id="feed"></section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
